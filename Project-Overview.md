@@ -7,4 +7,12 @@ The project is currently making use of two Databases, one located in the usual L
 
 There are three servers used for this Project. The original plan is to separate tasks and hand over work loads from the main Server to the two Helpers. The last server was also setup to use for testing purposes and I was also planning to use one of the two Helpers to run the Facebook Messenger Bot App product. 
 
-(I will include credential details later).
+> To sum it up: 
+> 1. We perform lookup in the database at scheduled time for new Contracts for each product type.
+> 2. We create campaigns for each new contract. 
+> 3. We create Ads with corresponding bidding, targeting, ad creative, etc. for each campaign. 
+> 4. We check at certain time interval to see if the campaign has met delivery requirements. If yes, we turn it off. If no and the campaign is currently inactive, we turn it back on. 
+> 5. We look into the publishedfeed tables every 6 hours and build out new Ads for new VINs and deactivate the ones that went out of feed. 
+
+
+(Credential details will be sent later).
